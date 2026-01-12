@@ -1,0 +1,2035 @@
+Id: 1
+ExeStack:
+(Int a;(Int b;(a = 2 + 3 * 5;(b = a + 1;print(b)))))
+SymTable:
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+(Int a;(Int b;(a = 2 + 3 * 5;(b = a + 1;print(b)))))
+SymTable:
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+Int a
+(Int b;(a = 2 + 3 * 5;(b = a + 1;print(b))))
+SymTable:
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+Int a
+(Int b;(a = 2 + 3 * 5;(b = a + 1;print(b))))
+SymTable:
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+(Int b;(a = 2 + 3 * 5;(b = a + 1;print(b))))
+SymTable:
+a --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+(Int b;(a = 2 + 3 * 5;(b = a + 1;print(b))))
+SymTable:
+a --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+Int b
+(a = 2 + 3 * 5;(b = a + 1;print(b)))
+SymTable:
+a --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+Int b
+(a = 2 + 3 * 5;(b = a + 1;print(b)))
+SymTable:
+a --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+(a = 2 + 3 * 5;(b = a + 1;print(b)))
+SymTable:
+a --> 0
+b --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+(a = 2 + 3 * 5;(b = a + 1;print(b)))
+SymTable:
+a --> 0
+b --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+a = 2 + 3 * 5
+(b = a + 1;print(b))
+SymTable:
+a --> 0
+b --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+a = 2 + 3 * 5
+(b = a + 1;print(b))
+SymTable:
+a --> 0
+b --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+(b = a + 1;print(b))
+SymTable:
+a --> 17
+b --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+(b = a + 1;print(b))
+SymTable:
+a --> 17
+b --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+b = a + 1
+print(b)
+SymTable:
+a --> 17
+b --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+b = a + 1
+print(b)
+SymTable:
+a --> 17
+b --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+print(b)
+SymTable:
+a --> 17
+b --> 18
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+print(b)
+SymTable:
+a --> 17
+b --> 18
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+SymTable:
+a --> 17
+b --> 18
+Out:
+18
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 2
+ExeStack:
+(Int v;(v = 2;print(v)))
+SymTable:
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 2
+ExeStack:
+Int v
+(v = 2;print(v))
+SymTable:
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 2
+ExeStack:
+Int v
+(v = 2;print(v))
+SymTable:
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 2
+ExeStack:
+(v = 2;print(v))
+SymTable:
+v --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 2
+ExeStack:
+(v = 2;print(v))
+SymTable:
+v --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 2
+ExeStack:
+v = 2
+print(v)
+SymTable:
+v --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 2
+ExeStack:
+v = 2
+print(v)
+SymTable:
+v --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 2
+ExeStack:
+print(v)
+SymTable:
+v --> 2
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 2
+ExeStack:
+print(v)
+SymTable:
+v --> 2
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 2
+ExeStack:
+SymTable:
+v --> 2
+Out:
+2
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 3
+ExeStack:
+(Int v;(Ref(Int) a;(v = 10;(NewStmt(a, 22);(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a))))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 3
+ExeStack:
+Int v
+(Ref(Int) a;(v = 10;(NewStmt(a, 22);(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a)))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 3
+ExeStack:
+Int v
+(Ref(Int) a;(v = 10;(NewStmt(a, 22);(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a)))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 3
+ExeStack:
+(Ref(Int) a;(v = 10;(NewStmt(a, 22);(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a)))))))
+SymTable:
+v --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 3
+ExeStack:
+(Ref(Int) a;(v = 10;(NewStmt(a, 22);(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a)))))))
+SymTable:
+v --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 3
+ExeStack:
+Ref(Int) a
+(v = 10;(NewStmt(a, 22);(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a))))))
+SymTable:
+v --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 3
+ExeStack:
+Ref(Int) a
+(v = 10;(NewStmt(a, 22);(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a))))))
+SymTable:
+v --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 3
+ExeStack:
+(v = 10;(NewStmt(a, 22);(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a))))))
+SymTable:
+a --> RefValue(0, Int)
+v --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 3
+ExeStack:
+(v = 10;(NewStmt(a, 22);(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a))))))
+SymTable:
+a --> RefValue(0, Int)
+v --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 3
+ExeStack:
+v = 10
+(NewStmt(a, 22);(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a)))))
+SymTable:
+a --> RefValue(0, Int)
+v --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 3
+ExeStack:
+v = 10
+(NewStmt(a, 22);(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a)))))
+SymTable:
+a --> RefValue(0, Int)
+v --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 3
+ExeStack:
+(NewStmt(a, 22);(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a)))))
+SymTable:
+a --> RefValue(0, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 3
+ExeStack:
+(NewStmt(a, 22);(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a)))))
+SymTable:
+a --> RefValue(0, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 3
+ExeStack:
+NewStmt(a, 22)
+(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a))))
+SymTable:
+a --> RefValue(0, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 3
+ExeStack:
+NewStmt(a, 22)
+(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a))))
+SymTable:
+a --> RefValue(0, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 3
+ExeStack:
+(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a))))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+1 -> 22
+----------------------------------------
+
+Id: 3
+ExeStack:
+(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a))))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+1 -> 22
+----------------------------------------
+
+Id: 3
+ExeStack:
+fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))))
+(print(v);print(ReadHeapExp(a)))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+1 -> 22
+----------------------------------------
+
+Id: 3
+ExeStack:
+fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))))
+(print(v);print(ReadHeapExp(a)))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+1 -> 22
+----------------------------------------
+
+Id: 3
+ExeStack:
+(print(v);print(ReadHeapExp(a)))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+1 -> 22
+----------------------------------------
+
+Id: 4
+ExeStack:
+(WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a)))))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+1 -> 22
+----------------------------------------
+
+Id: 3
+ExeStack:
+(print(v);print(ReadHeapExp(a)))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+1 -> 22
+----------------------------------------
+
+Id: 4
+ExeStack:
+(WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a)))))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+1 -> 22
+----------------------------------------
+
+Id: 3
+ExeStack:
+print(v)
+print(ReadHeapExp(a))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+1 -> 22
+----------------------------------------
+
+Id: 4
+ExeStack:
+WriteHeapStmt(a, 30)
+(v = 32;(print(v);print(ReadHeapExp(a))))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+1 -> 22
+----------------------------------------
+
+Id: 3
+ExeStack:
+print(v)
+print(ReadHeapExp(a))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+1 -> 22
+----------------------------------------
+
+Id: 4
+ExeStack:
+WriteHeapStmt(a, 30)
+(v = 32;(print(v);print(ReadHeapExp(a))))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+1 -> 22
+----------------------------------------
+
+Id: 3
+ExeStack:
+print(ReadHeapExp(a))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+10
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
+Id: 4
+ExeStack:
+(v = 32;(print(v);print(ReadHeapExp(a))))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+10
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
+Id: 3
+ExeStack:
+print(ReadHeapExp(a))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+10
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
+Id: 4
+ExeStack:
+(v = 32;(print(v);print(ReadHeapExp(a))))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+10
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
+Id: 3
+ExeStack:
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+10
+30
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
+Id: 4
+ExeStack:
+v = 32
+(print(v);print(ReadHeapExp(a)))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+10
+30
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
+Id: 4
+ExeStack:
+v = 32
+(print(v);print(ReadHeapExp(a)))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+10
+30
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
+Id: 4
+ExeStack:
+(print(v);print(ReadHeapExp(a)))
+SymTable:
+a --> RefValue(1, Int)
+v --> 32
+Out:
+10
+30
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
+Id: 4
+ExeStack:
+(print(v);print(ReadHeapExp(a)))
+SymTable:
+a --> RefValue(1, Int)
+v --> 32
+Out:
+10
+30
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
+Id: 4
+ExeStack:
+print(v)
+print(ReadHeapExp(a))
+SymTable:
+a --> RefValue(1, Int)
+v --> 32
+Out:
+10
+30
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
+Id: 4
+ExeStack:
+print(v)
+print(ReadHeapExp(a))
+SymTable:
+a --> RefValue(1, Int)
+v --> 32
+Out:
+10
+30
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
+Id: 4
+ExeStack:
+print(ReadHeapExp(a))
+SymTable:
+a --> RefValue(1, Int)
+v --> 32
+Out:
+10
+30
+32
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
+Id: 4
+ExeStack:
+print(ReadHeapExp(a))
+SymTable:
+a --> RefValue(1, Int)
+v --> 32
+Out:
+10
+30
+32
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
+Id: 4
+ExeStack:
+SymTable:
+a --> RefValue(1, Int)
+v --> 32
+Out:
+10
+30
+32
+30
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
+Id: 1
+ExeStack:
+(Int a;(Int b;(a = 2 + 3 * 5;(b = a + 1;print(b)))))
+SymTable:
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+Int a
+(Int b;(a = 2 + 3 * 5;(b = a + 1;print(b))))
+SymTable:
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+Int a
+(Int b;(a = 2 + 3 * 5;(b = a + 1;print(b))))
+SymTable:
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+(Int b;(a = 2 + 3 * 5;(b = a + 1;print(b))))
+SymTable:
+a --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+(Int b;(a = 2 + 3 * 5;(b = a + 1;print(b))))
+SymTable:
+a --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+Int b
+(a = 2 + 3 * 5;(b = a + 1;print(b)))
+SymTable:
+a --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+Int b
+(a = 2 + 3 * 5;(b = a + 1;print(b)))
+SymTable:
+a --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+(a = 2 + 3 * 5;(b = a + 1;print(b)))
+SymTable:
+a --> 0
+b --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+(a = 2 + 3 * 5;(b = a + 1;print(b)))
+SymTable:
+a --> 0
+b --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+a = 2 + 3 * 5
+(b = a + 1;print(b))
+SymTable:
+a --> 0
+b --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+a = 2 + 3 * 5
+(b = a + 1;print(b))
+SymTable:
+a --> 0
+b --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+(b = a + 1;print(b))
+SymTable:
+a --> 17
+b --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+(b = a + 1;print(b))
+SymTable:
+a --> 17
+b --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+b = a + 1
+print(b)
+SymTable:
+a --> 17
+b --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+b = a + 1
+print(b)
+SymTable:
+a --> 17
+b --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+print(b)
+SymTable:
+a --> 17
+b --> 18
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+print(b)
+SymTable:
+a --> 17
+b --> 18
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+SymTable:
+a --> 17
+b --> 18
+Out:
+18
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 2
+ExeStack:
+(Int v;(Ref(Int) a;(v = 10;(NewStmt(a, 22);(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a))))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 2
+ExeStack:
+Int v
+(Ref(Int) a;(v = 10;(NewStmt(a, 22);(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a)))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 2
+ExeStack:
+Int v
+(Ref(Int) a;(v = 10;(NewStmt(a, 22);(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a)))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 2
+ExeStack:
+(Ref(Int) a;(v = 10;(NewStmt(a, 22);(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a)))))))
+SymTable:
+v --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 2
+ExeStack:
+(Ref(Int) a;(v = 10;(NewStmt(a, 22);(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a)))))))
+SymTable:
+v --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 2
+ExeStack:
+Ref(Int) a
+(v = 10;(NewStmt(a, 22);(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a))))))
+SymTable:
+v --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 2
+ExeStack:
+Ref(Int) a
+(v = 10;(NewStmt(a, 22);(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a))))))
+SymTable:
+v --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 2
+ExeStack:
+(v = 10;(NewStmt(a, 22);(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a))))))
+SymTable:
+a --> RefValue(0, Int)
+v --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 2
+ExeStack:
+(v = 10;(NewStmt(a, 22);(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a))))))
+SymTable:
+a --> RefValue(0, Int)
+v --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 2
+ExeStack:
+v = 10
+(NewStmt(a, 22);(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a)))))
+SymTable:
+a --> RefValue(0, Int)
+v --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 2
+ExeStack:
+v = 10
+(NewStmt(a, 22);(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a)))))
+SymTable:
+a --> RefValue(0, Int)
+v --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 2
+ExeStack:
+(NewStmt(a, 22);(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a)))))
+SymTable:
+a --> RefValue(0, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 2
+ExeStack:
+(NewStmt(a, 22);(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a)))))
+SymTable:
+a --> RefValue(0, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 2
+ExeStack:
+NewStmt(a, 22)
+(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a))))
+SymTable:
+a --> RefValue(0, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 2
+ExeStack:
+NewStmt(a, 22)
+(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a))))
+SymTable:
+a --> RefValue(0, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 2
+ExeStack:
+(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a))))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+1 -> 22
+----------------------------------------
+
+Id: 2
+ExeStack:
+(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a))))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+1 -> 22
+----------------------------------------
+
+Id: 2
+ExeStack:
+fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))))
+(print(v);print(ReadHeapExp(a)))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+1 -> 22
+----------------------------------------
+
+Id: 2
+ExeStack:
+fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))))
+(print(v);print(ReadHeapExp(a)))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+1 -> 22
+----------------------------------------
+
+Id: 2
+ExeStack:
+(print(v);print(ReadHeapExp(a)))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+1 -> 22
+----------------------------------------
+
+Id: 3
+ExeStack:
+(WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a)))))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+1 -> 22
+----------------------------------------
+
+Id: 2
+ExeStack:
+(print(v);print(ReadHeapExp(a)))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+1 -> 22
+----------------------------------------
+
+Id: 3
+ExeStack:
+(WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a)))))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+1 -> 22
+----------------------------------------
+
+Id: 2
+ExeStack:
+print(v)
+print(ReadHeapExp(a))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+1 -> 22
+----------------------------------------
+
+Id: 3
+ExeStack:
+WriteHeapStmt(a, 30)
+(v = 32;(print(v);print(ReadHeapExp(a))))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+1 -> 22
+----------------------------------------
+
+Id: 2
+ExeStack:
+print(v)
+print(ReadHeapExp(a))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+1 -> 22
+----------------------------------------
+
+Id: 3
+ExeStack:
+WriteHeapStmt(a, 30)
+(v = 32;(print(v);print(ReadHeapExp(a))))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+1 -> 22
+----------------------------------------
+
+Id: 2
+ExeStack:
+print(ReadHeapExp(a))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+10
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
+Id: 3
+ExeStack:
+(v = 32;(print(v);print(ReadHeapExp(a))))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+10
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
+Id: 2
+ExeStack:
+print(ReadHeapExp(a))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+10
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
+Id: 3
+ExeStack:
+(v = 32;(print(v);print(ReadHeapExp(a))))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+10
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
+Id: 2
+ExeStack:
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+10
+30
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
+Id: 3
+ExeStack:
+v = 32
+(print(v);print(ReadHeapExp(a)))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+10
+30
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
+Id: 3
+ExeStack:
+v = 32
+(print(v);print(ReadHeapExp(a)))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+10
+30
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
+Id: 3
+ExeStack:
+(print(v);print(ReadHeapExp(a)))
+SymTable:
+a --> RefValue(1, Int)
+v --> 32
+Out:
+10
+30
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
+Id: 3
+ExeStack:
+(print(v);print(ReadHeapExp(a)))
+SymTable:
+a --> RefValue(1, Int)
+v --> 32
+Out:
+10
+30
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
+Id: 3
+ExeStack:
+print(v)
+print(ReadHeapExp(a))
+SymTable:
+a --> RefValue(1, Int)
+v --> 32
+Out:
+10
+30
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
+Id: 3
+ExeStack:
+print(v)
+print(ReadHeapExp(a))
+SymTable:
+a --> RefValue(1, Int)
+v --> 32
+Out:
+10
+30
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
+Id: 3
+ExeStack:
+print(ReadHeapExp(a))
+SymTable:
+a --> RefValue(1, Int)
+v --> 32
+Out:
+10
+30
+32
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
+Id: 3
+ExeStack:
+print(ReadHeapExp(a))
+SymTable:
+a --> RefValue(1, Int)
+v --> 32
+Out:
+10
+30
+32
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
+Id: 3
+ExeStack:
+SymTable:
+a --> RefValue(1, Int)
+v --> 32
+Out:
+10
+30
+32
+30
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
+Id: 1
+ExeStack:
+(Int v;(Ref(Int) a;(v = 10;(NewStmt(a, 22);(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a))))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+Int v
+(Ref(Int) a;(v = 10;(NewStmt(a, 22);(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a)))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+Int v
+(Ref(Int) a;(v = 10;(NewStmt(a, 22);(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a)))))))
+SymTable:
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+(Ref(Int) a;(v = 10;(NewStmt(a, 22);(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a)))))))
+SymTable:
+v --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+(Ref(Int) a;(v = 10;(NewStmt(a, 22);(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a)))))))
+SymTable:
+v --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+Ref(Int) a
+(v = 10;(NewStmt(a, 22);(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a))))))
+SymTable:
+v --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+Ref(Int) a
+(v = 10;(NewStmt(a, 22);(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a))))))
+SymTable:
+v --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+(v = 10;(NewStmt(a, 22);(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a))))))
+SymTable:
+a --> RefValue(0, Int)
+v --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+(v = 10;(NewStmt(a, 22);(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a))))))
+SymTable:
+a --> RefValue(0, Int)
+v --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+v = 10
+(NewStmt(a, 22);(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a)))))
+SymTable:
+a --> RefValue(0, Int)
+v --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+v = 10
+(NewStmt(a, 22);(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a)))))
+SymTable:
+a --> RefValue(0, Int)
+v --> 0
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+(NewStmt(a, 22);(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a)))))
+SymTable:
+a --> RefValue(0, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+(NewStmt(a, 22);(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a)))))
+SymTable:
+a --> RefValue(0, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+NewStmt(a, 22)
+(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a))))
+SymTable:
+a --> RefValue(0, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+NewStmt(a, 22)
+(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a))))
+SymTable:
+a --> RefValue(0, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+----------------------------------------
+
+Id: 1
+ExeStack:
+(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a))))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+1 -> 22
+----------------------------------------
+
+Id: 1
+ExeStack:
+(fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))));(print(v);print(ReadHeapExp(a))))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+1 -> 22
+----------------------------------------
+
+Id: 1
+ExeStack:
+fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))))
+(print(v);print(ReadHeapExp(a)))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+1 -> 22
+----------------------------------------
+
+Id: 1
+ExeStack:
+fork((WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a))))))
+(print(v);print(ReadHeapExp(a)))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+1 -> 22
+----------------------------------------
+
+Id: 1
+ExeStack:
+(print(v);print(ReadHeapExp(a)))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+1 -> 22
+----------------------------------------
+
+Id: 2
+ExeStack:
+(WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a)))))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+1 -> 22
+----------------------------------------
+
+Id: 1
+ExeStack:
+(print(v);print(ReadHeapExp(a)))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+1 -> 22
+----------------------------------------
+
+Id: 2
+ExeStack:
+(WriteHeapStmt(a, 30);(v = 32;(print(v);print(ReadHeapExp(a)))))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+1 -> 22
+----------------------------------------
+
+Id: 1
+ExeStack:
+print(v)
+print(ReadHeapExp(a))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+1 -> 22
+----------------------------------------
+
+Id: 2
+ExeStack:
+WriteHeapStmt(a, 30)
+(v = 32;(print(v);print(ReadHeapExp(a))))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+1 -> 22
+----------------------------------------
+
+Id: 1
+ExeStack:
+print(v)
+print(ReadHeapExp(a))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+1 -> 22
+----------------------------------------
+
+Id: 2
+ExeStack:
+WriteHeapStmt(a, 30)
+(v = 32;(print(v);print(ReadHeapExp(a))))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+FileTable:
+Heap:
+1 -> 22
+----------------------------------------
+
+Id: 1
+ExeStack:
+print(ReadHeapExp(a))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+10
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
+Id: 2
+ExeStack:
+(v = 32;(print(v);print(ReadHeapExp(a))))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+10
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
+Id: 1
+ExeStack:
+print(ReadHeapExp(a))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+10
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
+Id: 2
+ExeStack:
+(v = 32;(print(v);print(ReadHeapExp(a))))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+10
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
+Id: 1
+ExeStack:
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+10
+30
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
+Id: 2
+ExeStack:
+v = 32
+(print(v);print(ReadHeapExp(a)))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+10
+30
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
+Id: 2
+ExeStack:
+v = 32
+(print(v);print(ReadHeapExp(a)))
+SymTable:
+a --> RefValue(1, Int)
+v --> 10
+Out:
+10
+30
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
+Id: 2
+ExeStack:
+(print(v);print(ReadHeapExp(a)))
+SymTable:
+a --> RefValue(1, Int)
+v --> 32
+Out:
+10
+30
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
+Id: 2
+ExeStack:
+(print(v);print(ReadHeapExp(a)))
+SymTable:
+a --> RefValue(1, Int)
+v --> 32
+Out:
+10
+30
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
+Id: 2
+ExeStack:
+print(v)
+print(ReadHeapExp(a))
+SymTable:
+a --> RefValue(1, Int)
+v --> 32
+Out:
+10
+30
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
+Id: 2
+ExeStack:
+print(v)
+print(ReadHeapExp(a))
+SymTable:
+a --> RefValue(1, Int)
+v --> 32
+Out:
+10
+30
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
+Id: 2
+ExeStack:
+print(ReadHeapExp(a))
+SymTable:
+a --> RefValue(1, Int)
+v --> 32
+Out:
+10
+30
+32
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
+Id: 2
+ExeStack:
+print(ReadHeapExp(a))
+SymTable:
+a --> RefValue(1, Int)
+v --> 32
+Out:
+10
+30
+32
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
+Id: 2
+ExeStack:
+SymTable:
+a --> RefValue(1, Int)
+v --> 32
+Out:
+10
+30
+32
+30
+FileTable:
+Heap:
+1 -> 30
+----------------------------------------
+
